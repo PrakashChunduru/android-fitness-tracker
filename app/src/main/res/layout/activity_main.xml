@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F1F8E9">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="💪 Fitness Tracker" android:textSize="22sp" android:textStyle="bold"
+            android:padding="16dp" android:background="#2E7D32" android:textColor="#FFFFFF"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="8dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="#FFFFFF" android:layout_margin="4dp" android:padding="10dp">
+                <TextView android:id="@+id/tvSteps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textSize="20sp" android:textStyle="bold" android:textColor="#2E7D32"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Steps" android:textSize="11sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="#FFFFFF" android:layout_margin="4dp" android:padding="10dp">
+                <TextView android:id="@+id/tvCal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textSize="20sp" android:textStyle="bold" android:textColor="#F57F17"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calories" android:textSize="11sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="#FFFFFF" android:layout_margin="4dp" android:padding="10dp">
+                <TextView android:id="@+id/tvDist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.0" android:textSize="20sp" android:textStyle="bold" android:textColor="#1565C0"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="KM" android:textSize="11sp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="4dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="#FFFFFF" android:layout_margin="4dp" android:padding="8dp">
+                <TextView android:id="@+id/tvWorkouts" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 workouts" android:textSize="14sp" android:textStyle="bold" android:textColor="#C62828"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="#FFFFFF" android:layout_margin="4dp" android:padding="8dp">
+                <TextView android:id="@+id/tvTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 min" android:textSize="14sp" android:textStyle="bold" android:textColor="#6A1B9A"/>
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🏋️ Log Workout" android:textSize="16sp" android:textStyle="bold" android:padding="16dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="8dp">
+            <Button android:id="@+id/btnRun"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏃 Run"   android:layout_margin="4dp"/>
+            <Button android:id="@+id/btnCycle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🚴 Cycle" android:layout_margin="4dp"/>
+            <Button android:id="@+id/btnGym"   android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💪 Gym"   android:layout_margin="4dp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="8dp" android:paddingBottom="8dp">
+            <Button android:id="@+id/btnYoga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🧘 Yoga" android:layout_margin="4dp"/>
+            <Button android:id="@+id/btnSwim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏊 Swim" android:layout_margin="4dp"/>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🧮 BMI Calculator" android:textSize="16sp" android:textStyle="bold" android:padding="16dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <EditText android:id="@+id/etWeight" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Weight (kg)" android:inputType="numberDecimal" android:layout_margin="4dp"/>
+            <EditText android:id="@+id/etHeight" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Height (cm)" android:inputType="numberDecimal" android:layout_margin="4dp"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnBMI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calculate BMI" android:layout_gravity="center" android:layout_margin="8dp"/>
+        <TextView android:id="@+id/tvBMI" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textSize="14sp" android:textStyle="bold" android:padding="8dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📋 Activity Log" android:textSize="16sp" android:textStyle="bold" android:padding="16dp"/>
+        <LinearLayout android:id="@+id/logContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="16dp" android:paddingBottom="16dp"/>
+    </LinearLayout>
+</ScrollView>
